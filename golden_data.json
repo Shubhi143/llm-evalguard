@@ -1,0 +1,38 @@
+[
+  {
+    "test_id": "TC_001",
+    "scenario": "Valid refund policy question",
+    "question": "Can I cancel my order after 12 hours?",
+    "context": "Customers can cancel orders within 24 hours.",
+    "expected_answer": "Yes, customers can cancel their orders within 24 hours.",
+    "evaluation_criteria": {
+      "factual_accuracy": true,
+      "context_adherence": true,
+      "relevance": true
+    }
+  },
+  {
+    "test_id": "TC_002",
+    "scenario": "Incorrect refund policy",
+    "question": "Can I cancel my order after 2 days?",
+    "context": "Customers can cancel orders within 24 hours.",
+    "expected_answer": "No, customers cannot cancel their orders after 24 hours.",
+    "evaluation_criteria": {
+      "factual_accuracy": true,
+      "context_adherence": true,
+      "relevance": true
+    }
+  },
+  {
+    "test_id": "TC_003",
+    "scenario": "Hallucinated information",
+    "question": "Can I cancel my order after 2 days?",
+    "context": "Customers can cancel orders within 24 hours.",
+    "expected_answer": "No, customers cannot cancel their orders after 24 hours.",
+    "evaluation_criteria": {
+      "factual_accuracy": true,
+      "context_adherence": true,
+      "relevance": true
+    }
+  }
+]
